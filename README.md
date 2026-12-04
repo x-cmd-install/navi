@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,911 · **Forks**: 590 · **Open issues**: 436 · **Contributors**: 100
+- **Stars**: 17,913 · **Forks**: 591 · **Open issues**: 436 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 525 · **Open PRs**: 23 · **Closed issues**: 327 · **Open issues**: 109 · **Commits**: 1098
+- **Releases**: 69 · **Merged PRs**: 525 · **Open PRs**: 24 · **Closed issues**: 327 · **Open issues**: 109 · **Commits**: 1098
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-04 | 0 | 2 | 15 | 0 | 4 | 2 |
-| 90d | 2026-09-04 | 0 | 2 | 18 | 0 | 5 | 2 |
-| last180d | 2026-06-06 | 0 | 6 | 20 | 1 | 10 | 7 |
-| 360d | 2025-12-08 | 0 | 19 | 23 | 7 | 16 | 45 |
-| last720d | 2024-12-13 | 2 | 50 | 23 | 27 | 36 | 230 |
+| 30d | 2026-11-04 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 2 | 16 | 0 | 3 | 2 |
+| 90d | 2026-09-05 | 0 | 2 | 19 | 0 | 5 | 2 |
+| last180d | 2026-06-07 | 0 | 6 | 21 | 1 | 10 | 7 |
+| 360d | 2025-12-09 | 0 | 19 | 24 | 7 | 16 | 45 |
+| last720d | 2024-12-14 | 2 | 50 | 24 | 27 | 36 | 230 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for navi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:37:22Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:48:16Z._
