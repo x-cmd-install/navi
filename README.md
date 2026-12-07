@@ -26,7 +26,7 @@ Total: **4,552** lines of code across **70** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.7 / 10**
+Overall score: **3.6 / 10**
 
 Lowest-scoring checks:
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 2 | 17 | 0 | 3 | 0 |
-| 90d | 2026-09-07 | 0 | 2 | 20 | 0 | 5 | 0 |
-| last180d | 2026-06-09 | 0 | 6 | 22 | 1 | 10 | 0 |
-| 360d | 2025-12-11 | 0 | 19 | 25 | 7 | 16 | 0 |
-| last720d | 2024-12-16 | 2 | 50 | 25 | 27 | 36 | 230 |
+| 30d | 2026-11-07 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 0 | 2 | 17 | 0 | 3 | 2 |
+| 90d | 2026-09-08 | 0 | 2 | 20 | 0 | 5 | 2 |
+| last180d | 2026-06-10 | 0 | 6 | 22 | 1 | 10 | 7 |
+| 360d | 2025-12-12 | 0 | 19 | 25 | 7 | 16 | 45 |
+| last720d | 2024-12-17 | 2 | 50 | 25 | 27 | 36 | 230 |
 
 ## Release assets
 
@@ -75,6 +75,18 @@ Lowest-scoring checks:
 | [navi-v2.24.0-x86_64-pc-windows-gnu.zip](https://github.com/denisidoro/navi/releases/download/v2.24.0/navi-v2.24.0-x86_64-pc-windows-gnu.zip) | 1.9 MiB | `native/win/x64` |
 | [navi-v2.24.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/denisidoro/navi/releases/download/v2.24.0/navi-v2.24.0-x86_64-unknown-linux-musl.tar.gz) | 1.4 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **80** distros on [repology.org](https://repology.org/project/navi). **45** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.24.0` | ✅ latest |
+| Homebrew | `2.24.0` | ✅ latest |
+| Fedora rawhide | `2.20.1` | ⚠️ outdated |
+| Nix unstable | `2.24.0` | ✅ latest |
+| Alpine edge | `2.24.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for navi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `navi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +96,4 @@ Install metadata for navi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:06:59Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:32:02Z._
