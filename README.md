@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,924 · **Forks**: 590 · **Open issues**: 436 · **Contributors**: 100
+- **Stars**: 17,924 · **Forks**: 589 · **Open issues**: 436 · **Contributors**: 100
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 2 | 17 | 0 | 3 | 2 |
-| 90d | 2026-09-09 | 0 | 2 | 20 | 0 | 5 | 2 |
-| last180d | 2026-06-11 | 0 | 6 | 22 | 1 | 10 | 7 |
-| 360d | 2025-12-13 | 0 | 19 | 25 | 7 | 16 | 45 |
-| last720d | 2024-12-18 | 2 | 50 | 25 | 27 | 36 | 230 |
+| 30d | 2026-11-09 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 2 | 17 | 0 | 3 | 2 |
+| 90d | 2026-09-10 | 0 | 2 | 20 | 0 | 5 | 2 |
+| last180d | 2026-06-12 | 0 | 6 | 22 | 1 | 9 | 7 |
+| 360d | 2025-12-14 | 0 | 19 | 25 | 7 | 16 | 45 |
+| last720d | 2024-12-19 | 2 | 50 | 25 | 27 | 35 | 230 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for navi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:35:36Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:07:01Z._
